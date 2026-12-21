@@ -1,0 +1,10 @@
+name: ara3613
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Trail Routes Elevation & Effort Estimator — estimates effort for trail routes with a Naismith-style model: time, climb per km, effort score and energy (ARA 3613, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3613:
+    main: src/main.cr
